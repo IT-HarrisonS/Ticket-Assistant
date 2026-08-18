@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "appId": null,
+  "appDisplayName": "OcyonBio IT Assist",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "a1778217-f0ba-e6ea-ad6c-7081b6b7cc15",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "fe0fd509-36cf-4d64-a093-c4720ba5ed78": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio",
+      "displayName": "Microsoft Copilot Studio",
+      "dataSources": [
+        "microsoftcopilotstudio"
+      ],
+      "authenticationType": "oauthDefault",
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {}
+}
